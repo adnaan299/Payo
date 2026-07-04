@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+::selection{
+    background-color:oklch(90.1% 0.058 230.902)
+}
